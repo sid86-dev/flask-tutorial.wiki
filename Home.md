@@ -18,18 +18,6 @@
 
 <hr>
 
-## Table of Content
-
-
-- [Installation](#installation)
-- [Minimal app](#minimal-app)
-- [Debug Mode](#debug-mode)
-- [Routing](#routing)
-- [Url Variables](#url-variables)
-
-
-<hr>
-
 **Required:** 
 * A little experience with coding in python (variables, loops, methods/functions, etc)
 * Patience
