@@ -8,7 +8,7 @@
 
 ## Minimal app
 
-[Code Here ⚙️](/minimal_app)
+[Code Here ⚙️](https://github.com/sid86-dev/flask-tutorial/tree/master/minimal_app)
 
 ```python
 from flask import Flask
@@ -37,7 +37,7 @@ if __name__=="__main__":
 
 ## Debug Mode
 
-[Code Here ⚙️](/debug_mode)
+[Code Here ⚙️](https://github.com/sid86-dev/flask-tutorial/tree/master/debug_mode)
 
 ```python
 from flask import Flask
@@ -61,7 +61,7 @@ if __name__=="__main__":
 
 ## Routing
 
-[Code Here ⚙️](/routing)
+[Code Here ⚙️](https://github.com/sid86-dev/flask-tutorial/tree/master/routing)
 
 ```python
 from flask import Flask
@@ -93,7 +93,7 @@ if __name__=="__main__":
 
 ## Url Variables
 
-[Code Here ⚙️](/url_variables)
+[Code Here ⚙️](https://github.com/sid86-dev/flask-tutorial/tree/master/url_variables)
 
 
 ```python
